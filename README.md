@@ -6,6 +6,8 @@ stations, built with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 It uses the National Rail **Live Departure Board** (LDBWS) REST API from the
 [Rail Data Marketplace](https://raildata.org.uk/dashboard/dataProduct/P-d81d6eaf-8060-4467-a339-1c833e50cbbe/discussion).
 
+![ukrailtui showing departures from Upminster to Limehouse](docs/screenshot.png)
+
 ## Setup
 
 1. Get a free API key for the *Live Departure Board* product on the Rail Data
